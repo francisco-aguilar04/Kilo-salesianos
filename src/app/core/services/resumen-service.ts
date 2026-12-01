@@ -3,6 +3,7 @@ import { collection, collectionData, Firestore } from '@angular/fire/firestore';
 import { Observable } from 'rxjs';
 import { Asociacion } from '../interfaces/asociacion';
 import { Caja } from '../interfaces/caja';
+import { Categoria } from '../interfaces/categoria';
 
 @Service()
 export class ResumenService {
@@ -21,4 +22,10 @@ export class ResumenService {
             idField: 'id',
         }) as Observable<Asociacion[]>;
     }
+
+    obtenerCategorias(): Observable<Categoria[]> {
+        const ref = collection(this.firestore, 'categorias');
+        return collectionData(ref, { idField: 'id' }) as Observable<Categoria[]>;
+    }
+
 }

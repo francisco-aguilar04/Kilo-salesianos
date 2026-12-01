@@ -89,8 +89,9 @@ export class AsociacionDetalleComponent {
 
   // Totales desde las cajas reales, igual que en la lista
   protected readonly totalCajas = computed(() => this.cajas()?.length ?? 0);
-  protected readonly totalKg = computed(() =>
-    (this.cajas() ?? []).reduce((suma, c) => suma + (c.pesoKg ?? 0), 0),
+  protected readonly totalKg = computed(
+    () =>
+      Math.round((this.cajas() ?? []).reduce((suma, c) => suma + (c.pesoKg ?? 0), 0) * 100) / 100,
   );
 
   // ---- Kilos y bolsas por categoría ----

@@ -1,0 +1,14 @@
+{
+  "name": "kilo-backup",
+  "version": "1.0.0",
+  "description": "Copia de seguridad y restauración de Firestore para Kilo salesianos",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "backup": "node backup.js",
+    "restore": "node restore.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.0.0"
+  }
+}
