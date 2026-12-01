@@ -1,8 +1,7 @@
 .resumen {
   max-width: 24rem;
   margin: 0 auto;
-  padding: calc(env(safe-area-inset-top, 0px) + 2rem) 1rem
-    calc(var(--navbar-alto) + env(safe-area-inset-bottom, 0px) + 1rem);
+  padding: calc(env(safe-area-inset-top, 0px) + 2rem) 1rem calc(var(--navbar-alto) + env(safe-area-inset-bottom, 0px) + 1rem);
 }
 
 .cabecera h1 {
@@ -133,7 +132,7 @@
   overflow-y: auto;
 }
 
-.fila + .fila {
+.fila+.fila {
   margin-top: 0.75rem;
 }
 
@@ -186,6 +185,12 @@
 
   .cabecera,
   .cifras {
+    grid-column: 1 / -1;
+  }
+
+  .cabecera,
+  .cifras,
+  .tarjeta--ancha {
     grid-column: 1 / -1;
   }
 
