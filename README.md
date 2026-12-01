@@ -62,21 +62,21 @@ Todo lo del voluntario, y además:
 
 |       Inicio de sesión        |            Escáner y bolsa abierta            |             Cerrar bolsa             |
 | :---------------------------: | :-------------------------------------------: | :----------------------------------: |
-| <![alt text](docs/login.jpeg) | <![alt text](docs/escaner_bolsa_abierta.jpeg) | <![alt text](docs/cerrar_bolsa.jpeg) |
+| ![alt text](docs/login.jpeg) | ![alt text](docs/escaner_bolsa_abierta.jpeg) | ![alt text](docs/cerrar_bolsa.jpeg) |
 
 |              Asignar entidad              |             Mis bolsas             |             Perfil             |
 | :---------------------------------------: | :--------------------------------: | :----------------------------: |
-| <![alt text](docs/asociar_a_entidad.jpeg) | <![alt text](docs/mis_bolsas.jpeg) | <![alt text](docs/perfil.jpeg) |
+| ![alt text](docs/asociar_a_entidad.jpeg) | ![alt text](docs/mis_bolsas.jpeg) | ![alt text](docs/perfil.jpeg) |
 
 ### Coordinador
 
 |             Resumen             |           Todas las bolsas           |
 | :-----------------------------: | :----------------------------------: |
-| <![alt text](docs/resumen.jpeg) | <![alt text](docs/rodas_bolsas.jpeg) |
+| ![alt text](docs/resumen.jpeg) | ![alt text](docs/rodas_bolsas.jpeg) |
 
 |            Entidades            |             Detalle de entidad             |            Kilos por categoría            |
 | :-----------------------------: | :----------------------------------------: | :---------------------------------------: |
-| <![alt text](docs/entidades.png) | <![alt text](docs/detalles_asociacion.jpeg) | <![alt text](docs/kilos_por_categori.jpeg) |
+| ![alt text](docs/entidades.png) | ![alt text](docs/detalles_asociacion.jpeg) | ![alt text](docs/kilos_por_categori.jpeg) |
 
 ---
 
