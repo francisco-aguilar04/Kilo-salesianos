@@ -76,7 +76,7 @@ Todo lo del voluntario, y además:
 
 |            Entidades            |             Detalle de entidad             |            Kilos por categoría            |
 | :-----------------------------: | :----------------------------------------: | :---------------------------------------: |
-| <[alt text](docs/entidades.png) | ![alt text](docs/detalles_asociacion.jpeg) | ![alt text](docs/kilos_por_categori.jpeg) |
+| <![alt text](docs/entidades.png) | <![alt text](docs/detalles_asociacion.jpeg) | <![alt text](docs/kilos_por_categori.jpeg) |
 
 ---
 
