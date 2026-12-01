@@ -1,0 +1,8 @@
+# Dependencias (se reinstalan con npm install)
+node_modules/
+
+# Las copias contienen TODOS los datos de la app: nunca al repositorio
+backups/
+
+# Clave de la cuenta de servicio: da acceso total al proyecto de Firebase
+clave-servicio.json

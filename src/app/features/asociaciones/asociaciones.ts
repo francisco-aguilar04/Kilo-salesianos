@@ -84,4 +84,8 @@ export class AsociacionesComponent {
       this.guardando.set(false);
     }
   }
+
+  protected formatearKilo(entidad: Asociacion): string {
+    return entidad.kgRecibidos.toFixed(2);
+  }
 }
