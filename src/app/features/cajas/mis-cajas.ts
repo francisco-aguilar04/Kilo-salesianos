@@ -155,8 +155,9 @@ export class MisCajasComponent {
   protected readonly asignadas = computed(() => this.filtrar(ESTADOS_CAJA.ASIGNADA));
 
   // ---- HU-09: asignar caja desde aquí ----
-  // Con kg y nº de cajas calculados desde las cajas reales
-  protected readonly asociaciones = toSignal(this.asociacionesService.obtenerConTotales(), {
+  // Usa los contadores kgRecibidos/numCajas de cada entidad (las transacciones de
+  // CajasService los mantienen al día): así no se descargan todas las bolsas asignadas.
+  protected readonly asociaciones = toSignal(this.asociacionesService.obtenerTodas(), {
     initialValue: [] as Asociacion[],
   });
 
