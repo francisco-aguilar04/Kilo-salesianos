@@ -55,8 +55,10 @@ export class InicioComponent {
       ),
   );
 
-  // Asociaciones de menos a más kg (HU-09), con kg y nº de cajas calculados desde las cajas reales
-  protected readonly asociaciones = toSignal(this.asociacionesService.obtenerConTotales(), {
+  // Asociaciones de menos a más kg (HU-09). Usa los contadores kgRecibidos/numCajas de cada
+  // entidad (las transacciones de CajasService los mantienen al día): así no se descargan
+  // todas las bolsas asignadas cada vez que se abre esta pantalla.
+  protected readonly asociaciones = toSignal(this.asociacionesService.obtenerTodas(), {
     initialValue: [],
   });
 
